@@ -2,6 +2,7 @@
 
 import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
 import ReactLenis from "lenis/react";
+import { Download } from "lucide-react";
 import ContactText from '@/components/sections/contact/ContactText';
 import FaqSplitMedia from '@/components/sections/faq/FaqSplitMedia';
 import FeatureCardTwelve from '@/components/sections/feature/FeatureCardTwelve';
@@ -14,6 +15,11 @@ import PricingCardNine from '@/components/sections/pricing/PricingCardNine';
 import TestimonialCardTen from '@/components/sections/testimonial/TestimonialCardTen';
 
 export default function LandingPage() {
+  const handleDownload = () => {
+    // Simulate video download processing
+    alert("Starting video download... Please wait while we process your 30-60 second clip.");
+  };
+
   return (
     <ThemeProvider
         defaultButtonVariant="hover-magnetic"
@@ -47,7 +53,7 @@ export default function LandingPage() {
       description="Convert any YouTube video into a 30-60 second clip perfect for TikTok, Reels, or Shorts. Just paste your link and start sharing."
       leftCarouselItems={[{imageSrc:"http://img.b2bpic.net/free-photo/customer-relationship-management-concept_23-2150038414.jpg?_wi=1",imageAlt:"Dashboard overview"},{imageSrc:"http://img.b2bpic.net/free-photo/3d-graph-computer-illustration_23-2151884856.jpg",imageAlt:"Editing suite"},{imageSrc:"http://img.b2bpic.net/free-vector/banking-app-interface-concept_23-2148592792.jpg",imageAlt:"Share to social"},{imageSrc:"http://img.b2bpic.net/free-photo/woman-typing-laptop-sitting-home-with-automation-lighting-system-using-voice-controlled-sma_482257-2844.jpg",imageAlt:"Export quality"},{imageSrc:"http://img.b2bpic.net/free-photo/representation-user-experience-interface-design_23-2150169842.jpg",imageAlt:"Fast processing"},{imageSrc:"http://img.b2bpic.net/free-photo/cosmic-background-with-blue-laser-lights_181624-15764.jpg",imageAlt:"User friendly"}]}
       rightCarouselItems={[{imageSrc:"http://img.b2bpic.net/free-photo/closeup-african-american-entrepreneur-analyzing-company-profit_482257-20207.jpg",imageAlt:"UI Element 1"},{imageSrc:"http://img.b2bpic.net/free-photo/business-analytics-financial-technology-concept-generative-ai_8829-2894.jpg",imageAlt:"UI Element 2"},{imageSrc:"http://img.b2bpic.net/free-photo/view-3d-gaming-device_23-2151005796.jpg",imageAlt:"UI Element 3"},{imageSrc:"http://img.b2bpic.net/free-photo/young-handsome-man-walking-evening-outside-street_1303-17048.jpg",imageAlt:"UI Element 4"},{imageSrc:"http://img.b2bpic.net/free-photo/close-up-data-center-computer-scientist-using-tablet-deploying-servers-network-hardware-it_482257-135612.jpg",imageAlt:"UI Element 5"},{imageSrc:"http://img.b2bpic.net/free-photo/extreme-close-up-shot-worker-server-hub-using-tablet_482257-90062.jpg",imageAlt:"UI Element 6"}]}
-      buttons={[{ text: "Get Started", href: "#contact" }]}
+      buttons={[{ text: "Get Started", href: "#contact" }, { text: "Download Clip", onClick: handleDownload }]}
     />
   </div>
 
@@ -57,9 +63,9 @@ export default function LandingPage() {
       textboxLayout="default"
       useInvertedBackground={true}
       features={[
-        { id: "1", label: "Fast", title: "Rapid Conversion", items: ["Convert to 60s clips", "Instant preview generation", "Smart scene detection"] },
-        { id: "2", label: "Simple", title: "One-Click Download", items: ["Download in MP4", "Optimized for social", "High bitrate quality"] },
-        { id: "3", label: "Smart", title: "AI Highlights", items: ["AI-driven trim", "Smart captioning", "Auto-framing tech"] }
+        { id: "1", label: "Fast", title: "Rapid Conversion", items: ["Convert to 60s clips", "Instant preview generation", "Smart scene detection"], buttons: [{ text: "Download", onClick: handleDownload }] },
+        { id: "2", label: "Simple", title: "One-Click Download", items: ["Download in MP4", "Optimized for social", "High bitrate quality"], buttons: [{ text: "Download", onClick: handleDownload }] },
+        { id: "3", label: "Smart", title: "AI Highlights", items: ["AI-driven trim", "Smart captioning", "Auto-framing tech"], buttons: [{ text: "Download", onClick: handleDownload }] }
       ]}
       title="Simple Processing Features"
       description="Designed for maximum efficiency and ease of use."
@@ -82,9 +88,9 @@ export default function LandingPage() {
       textboxLayout="default"
       useInvertedBackground={true}
       plans={[
-        { id: "basic", title: "Creator", price: "$9", period: "/mo", features: ["10 videos/mo", "Basic trim", "Standard quality"], button: { text: "Start" }, imageSrc: "http://img.b2bpic.net/free-photo/video-editor-analyzing-film-montage-computer_482257-114303.jpg" },
-        { id: "pro", title: "Professional", price: "$29", period: "/mo", features: ["50 videos/mo", "AI features", "4K export"], button: { text: "Upgrade" }, imageSrc: "http://img.b2bpic.net/free-photo/customer-relationship-management-concept_23-2150038414.jpg?_wi=2" },
-        { id: "enterprise", title: "Agency", price: "$99", period: "/mo", features: ["Unlimited videos", "Bulk upload", "Priority support"], button: { text: "Contact" }, imageSrc: "http://img.b2bpic.net/free-photo/empty-business-workplace-equipped-with-modern-tech-tools-serve-enterprise_482257-125151.jpg" }
+        { id: "basic", title: "Creator", price: "$9", period: "/mo", features: ["10 videos/mo", "Basic trim", "Standard quality"], button: { text: "Start", onClick: handleDownload }, imageSrc: "http://img.b2bpic.net/free-photo/video-editor-analyzing-film-montage-computer_482257-114303.jpg" },
+        { id: "pro", title: "Professional", price: "$29", period: "/mo", features: ["50 videos/mo", "AI features", "4K export"], button: { text: "Upgrade", onClick: handleDownload }, imageSrc: "http://img.b2bpic.net/free-photo/customer-relationship-management-concept_23-2150038414.jpg?_wi=2" },
+        { id: "enterprise", title: "Agency", price: "$99", period: "/mo", features: ["Unlimited videos", "Bulk upload", "Priority support"], button: { text: "Contact", href: "#contact" }, imageSrc: "http://img.b2bpic.net/free-photo/empty-business-workplace-equipped-with-modern-tech-tools-serve-enterprise_482257-125151.jpg" }
       ]}
       title="Choose Your Plan"
       description="Simple pricing for all your content needs."
@@ -145,7 +151,7 @@ export default function LandingPage() {
       useInvertedBackground={true}
       background={{ variant: "gradient-bars" }}
       text="Ready to transform your content?"
-      buttons={[{ text: "Get Started", href: "#" }]}
+      buttons={[{ text: "Download", onClick: handleDownload }]}
     />
   </div>
 
