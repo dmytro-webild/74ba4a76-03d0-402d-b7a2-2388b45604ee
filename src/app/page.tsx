@@ -61,7 +61,7 @@ export default function LandingPage() {
       description="Convert any YouTube video into a 30-60 second clip perfect for TikTok, Reels, or Shorts. Just paste your link and start sharing."
       leftCarouselItems={[
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/customer-relationship-management-concept_23-2150038414.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/customer-relationship-management-concept_23-2150038414.jpg?_wi=1",
           imageAlt: "Dashboard overview",
         },
         {
@@ -263,7 +263,7 @@ export default function LandingPage() {
           button: {
             text: "Upgrade",
           },
-          imageSrc: "http://img.b2bpic.net/free-photo/customer-relationship-management-concept_23-2150038414.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/customer-relationship-management-concept_23-2150038414.jpg?_wi=2",
           imageAlt: "fast processing speed tech",
         },
         {
